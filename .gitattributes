@@ -1,0 +1,7 @@
+# El tablero compara el MD5 exacto: los finales de linea no pueden cambiar.
+* text=auto
+fallas.csv text eol=lf
+version.txt text eol=lf
+CODIGOS.md text eol=lf
+fichas.csv text eol=lf
+FICHAS.md text eol=lf
